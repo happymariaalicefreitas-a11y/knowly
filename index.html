@@ -1,0 +1,1702 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Knowly – Aprenda com disciplina e diversão</title>
+  <meta name="description" content="Knowly é o app educacional que personaliza seu aprendizado com gamificação, rotinas de estudo e conteúdos interativos para crianças e adolescentes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ===== SCREEN: SPLASH ===== -->
+  <div id="screen-splash" class="screen active">
+    <div class="splash-bg">
+      <div class="splash-orb orb-1"></div>
+      <div class="splash-orb orb-2"></div>
+      <div class="splash-orb orb-3"></div>
+    </div>
+    <div class="splash-content">
+      <div class="logo-wrap">
+        <div class="logo-icon">
+          <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="40" cy="40" r="40" fill="url(#logoGrad)"/>
+            <ellipse cx="40" cy="44" rx="18" ry="16" fill="white" fill-opacity="0.95"/>
+            <circle cx="33" cy="40" r="5" fill="#7c3aed"/>
+            <circle cx="47" cy="40" r="5" fill="#7c3aed"/>
+            <circle cx="34.5" cy="38.5" r="2" fill="white"/>
+            <circle cx="48.5" cy="38.5" r="2" fill="white"/>
+            <ellipse cx="40" cy="47" rx="5" ry="2.5" fill="#f8a4b8"/>
+            <path d="M25 30 Q40 18 55 30" stroke="white" stroke-width="3" stroke-linecap="round" fill="none"/>
+            <rect x="36" y="16" width="8" height="6" rx="2" fill="white"/>
+            <rect x="33" y="13" width="14" height="5" rx="2.5" fill="white"/>
+            <path d="M20 34 C16 30 15 24 20 22" stroke="white" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+            <path d="M60 34 C64 30 65 24 60 22" stroke="white" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+            <defs>
+              <linearGradient id="logoGrad" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#8b5cf6"/>
+                <stop offset="100%" stop-color="#3b82f6"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <h1 class="logo-text">Knowly</h1>
+        <p class="logo-tagline">Aprenda. Evolua. Brilhe. ✨</p>
+      </div>
+      <div class="splash-loading">
+        <div class="loading-bar"><div class="loading-fill"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SCREEN: WELCOME ===== -->
+  <div id="screen-welcome" class="screen">
+    <div class="welcome-bg">
+      <div class="welcome-shapes">
+        <div class="shape s1"></div>
+        <div class="shape s2"></div>
+        <div class="shape s3"></div>
+      </div>
+    </div>
+    <div class="welcome-content">
+      <div class="welcome-hero">
+        <div class="hero-owl">
+          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" class="owl-svg">
+            <circle cx="100" cy="110" r="70" fill="url(#owlBody)"/>
+            <ellipse cx="100" cy="115" rx="50" ry="55" fill="white" fill-opacity="0.15"/>
+            <circle cx="80" cy="100" r="22" fill="white"/>
+            <circle cx="120" cy="100" r="22" fill="white"/>
+            <circle cx="80" cy="100" r="15" fill="#7c3aed"/>
+            <circle cx="120" cy="100" r="15" fill="#7c3aed"/>
+            <circle cx="84" cy="96" r="6" fill="white"/>
+            <circle cx="124" cy="96" r="6" fill="white"/>
+            <circle cx="82" cy="94" r="3" fill="#1e1b4b"/>
+            <circle cx="122" cy="94" r="3" fill="#1e1b4b"/>
+            <path d="M92 115 Q100 122 108 115" stroke="#f9a8d4" stroke-width="3" stroke-linecap="round" fill="none"/>
+            <polygon points="100,108 95,118 105,118" fill="#fbbf24"/>
+            <path d="M55 80 L65 65 L78 78" fill="#6d28d9"/>
+            <path d="M145 80 L135 65 L122 78" fill="#6d28d9"/>
+            <path d="M40 130 Q30 145 45 155 Q55 160 65 150" fill="#7c3aed"/>
+            <path d="M160 130 Q170 145 155 155 Q145 160 135 150" fill="#7c3aed"/>
+            <rect x="70" y="45" width="60" height="25" rx="12" fill="url(#capGrad)"/>
+            <polygon points="100,28 140,50 100,50 60,50" fill="url(#capGrad2)"/>
+            <line x1="140" y1="50" x2="150" y2="65" stroke="#fbbf24" stroke-width="2"/>
+            <circle cx="152" cy="67" r="4" fill="#fbbf24"/>
+            <defs>
+              <linearGradient id="owlBody" x1="30" y1="40" x2="170" y2="180" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#a78bfa"/>
+                <stop offset="100%" stop-color="#60a5fa"/>
+              </linearGradient>
+              <linearGradient id="capGrad" x1="70" y1="45" x2="130" y2="70" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#4c1d95"/>
+                <stop offset="100%" stop-color="#1e40af"/>
+              </linearGradient>
+              <linearGradient id="capGrad2" x1="60" y1="28" x2="140" y2="50" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#4c1d95"/>
+                <stop offset="100%" stop-color="#1e40af"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="floating-badges">
+          <div class="badge badge-xp float-1">⭐ +50 XP</div>
+          <div class="badge badge-streak float-2">🔥 7 dias!</div>
+          <div class="badge badge-level float-3">🏆 Nível 5</div>
+        </div>
+      </div>
+      <div class="welcome-text">
+        <h2>Bem-vindo ao <span class="grad-text">Knowly!</span></h2>
+        <p>O app que transforma estudar em uma aventura. Aprenda no seu ritmo, ganhe pontos e conquiste seus sonhos! 🚀</p>
+      </div>
+      <div class="welcome-actions">
+        <button id="btn-cadastro" class="btn btn-primary btn-lg">Criar minha conta</button>
+        <button id="btn-login" class="btn btn-ghost btn-lg">Já tenho conta</button>
+      </div>
+      <p class="welcome-footer">Alinhado ao <strong>ODS 4 – Educação de Qualidade 🌍</strong></p>
+    </div>
+  </div>
+
+  <!-- ===== SCREEN: CADASTRO ===== -->
+  <div id="screen-cadastro" class="screen">
+    <div class="auth-bg"></div>
+    <div class="auth-container">
+      <button class="btn-back" onclick="goTo('screen-welcome')">← Voltar</button>
+      <div class="auth-header">
+        <div class="auth-logo">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" width="40" height="40">
+            <circle cx="20" cy="20" r="20" fill="url(#authGrad)"/>
+            <ellipse cx="20" cy="22" rx="9" ry="8" fill="white"/>
+            <circle cx="16.5" cy="20" r="2.5" fill="#7c3aed"/>
+            <circle cx="23.5" cy="20" r="2.5" fill="#7c3aed"/>
+            <circle cx="17.3" cy="19.2" r="1" fill="white"/>
+            <circle cx="24.3" cy="19.2" r="1" fill="white"/>
+            <defs>
+              <linearGradient id="authGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#3b82f6"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <span>Knowly</span>
+        </div>
+        <h2>Crie sua conta</h2>
+        <p>Junte-se a milhares de estudantes!</p>
+      </div>
+      <form id="form-cadastro" class="auth-form" novalidate>
+        <div class="form-group">
+          <label for="cad-nome">Seu nome</label>
+          <div class="input-wrap">
+            <span class="input-icon">👤</span>
+            <input type="text" id="cad-nome" placeholder="Como você se chama?" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="cad-email">E-mail</label>
+          <div class="input-wrap">
+            <span class="input-icon">✉️</span>
+            <input type="email" id="cad-email" placeholder="seu@email.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="cad-senha">Senha</label>
+          <div class="input-wrap">
+            <span class="input-icon">🔒</span>
+            <input type="password" id="cad-senha" placeholder="Mínimo 6 caracteres" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="cad-nascimento">Data de nascimento</label>
+          <div class="input-wrap">
+            <span class="input-icon">🎂</span>
+            <input type="date" id="cad-nascimento" required />
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Criar conta grátis 🎉</button>
+        <p class="auth-switch">Já tem conta? <a href="#" onclick="goTo('screen-login')">Entrar</a></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===== SCREEN: LOGIN ===== -->
+  <div id="screen-login" class="screen">
+    <div class="auth-bg"></div>
+    <div class="auth-container">
+      <button class="btn-back" onclick="goTo('screen-welcome')">← Voltar</button>
+      <div class="auth-header">
+        <div class="auth-logo">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" width="40" height="40">
+            <circle cx="20" cy="20" r="20" fill="url(#authGrad2)"/>
+            <ellipse cx="20" cy="22" rx="9" ry="8" fill="white"/>
+            <circle cx="16.5" cy="20" r="2.5" fill="#7c3aed"/>
+            <circle cx="23.5" cy="20" r="2.5" fill="#7c3aed"/>
+            <circle cx="17.3" cy="19.2" r="1" fill="white"/>
+            <circle cx="24.3" cy="19.2" r="1" fill="white"/>
+            <defs>
+              <linearGradient id="authGrad2" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#3b82f6"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <span>Knowly</span>
+        </div>
+        <h2>Bem-vindo de volta!</h2>
+        <p>Continue sua jornada de aprendizado</p>
+      </div>
+      <form id="form-login" class="auth-form" novalidate>
+        <div class="form-group">
+          <label for="log-email">E-mail</label>
+          <div class="input-wrap">
+            <span class="input-icon">✉️</span>
+            <input type="email" id="log-email" placeholder="seu@email.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="log-senha">Senha</label>
+          <div class="input-wrap">
+            <span class="input-icon">🔒</span>
+            <input type="password" id="log-senha" placeholder="Sua senha" required />
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Entrar 🚀</button>
+        <p class="auth-switch">Não tem conta? <a href="#" onclick="goTo('screen-cadastro')">Criar agora</a></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===== SCREEN: DIAGNÓSTICO ===== -->
+  <div id="screen-diagnostico" class="screen">
+    <div class="diag-bg"></div>
+    <div class="diag-container">
+      <div class="diag-header">
+        <div class="diag-progress-bar">
+          <div class="diag-fill" id="diag-fill"></div>
+        </div>
+        <span class="diag-step-label" id="diag-step-label">Passo 1 de 5</span>
+      </div>
+      <div id="diag-steps">
+        <!-- Step 1 -->
+        <div class="diag-step active" data-step="1">
+          <div class="diag-icon">👋</div>
+          <h2>Olá! Vamos te conhecer melhor</h2>
+          <p>Qual é a sua idade?</p>
+          <div class="age-selector">
+            <button class="age-btn" data-age="6-8">6 – 8 anos</button>
+            <button class="age-btn" data-age="9-11">9 – 11 anos</button>
+            <button class="age-btn" data-age="12-14">12 – 14 anos</button>
+            <button class="age-btn" data-age="15-17">15 – 17 anos</button>
+            <button class="age-btn" data-age="18+">18+ anos</button>
+          </div>
+        </div>
+        <!-- Step 2 -->
+        <div class="diag-step" data-step="2">
+          <div class="diag-icon">📚</div>
+          <h2>Qual série você está?</h2>
+          <div class="grid-options">
+            <button class="opt-btn" data-val="1-3ef">1º ao 3º EF</button>
+            <button class="opt-btn" data-val="4-5ef">4º ao 5º EF</button>
+            <button class="opt-btn" data-val="6-7ef">6º ao 7º EF</button>
+            <button class="opt-btn" data-val="8-9ef">8º ao 9º EF</button>
+            <button class="opt-btn" data-val="1em">1º EM</button>
+            <button class="opt-btn" data-val="2em">2º EM</button>
+            <button class="opt-btn" data-val="3em">3º EM</button>
+            <button class="opt-btn" data-val="nenhum">Fora da escola</button>
+          </div>
+        </div>
+        <!-- Step 3 -->
+        <div class="diag-step" data-step="3">
+          <div class="diag-icon">🎯</div>
+          <h2>Quais matérias têm desafio para você?</h2>
+          <p>Selecione quantas quiser</p>
+          <div class="subjects-grid">
+            <button class="subj-btn" data-subj="matematica">➗ Matemática</button>
+            <button class="subj-btn" data-subj="portugues">📖 Português</button>
+            <button class="subj-btn" data-subj="ciencias">🔬 Ciências</button>
+            <button class="subj-btn" data-subj="historia">🏛️ História</button>
+            <button class="subj-btn" data-subj="geografia">🌍 Geografia</button>
+            <button class="subj-btn" data-subj="ingles">🇬🇧 Inglês</button>
+            <button class="subj-btn" data-subj="fisica">⚡ Física</button>
+            <button class="subj-btn" data-subj="quimica">🧪 Química</button>
+            <button class="subj-btn" data-subj="biologia">🧬 Biologia</button>
+            <button class="subj-btn" data-subj="arte">🎨 Arte</button>
+            <button class="subj-btn" data-subj="filosofia">🤔 Filosofia</button>
+            <button class="subj-btn" data-subj="edfísica">🏃 Ed. Física</button>
+            <button class="subj-btn" data-subj="idiomas">🌐 Idiomas</button>
+          </div>
+          <button class="btn btn-primary" id="btn-subj-next" onclick="nextDiagStep()">Continuar →</button>
+        </div>
+        <!-- Step 4 -->
+        <div class="diag-step" data-step="4">
+          <div class="diag-icon">⏰</div>
+          <h2>Quanto tempo você estuda por dia?</h2>
+          <div class="time-options">
+            <button class="time-btn" data-time="15">15 min</button>
+            <button class="time-btn" data-time="30">30 min</button>
+            <button class="time-btn" data-time="60">1 hora</button>
+            <button class="time-btn" data-time="90">1h 30min</button>
+            <button class="time-btn" data-time="120">2+ horas</button>
+          </div>
+        </div>
+        <!-- Step 5 -->
+        <div class="diag-step" data-step="5">
+          <div class="diag-icon">🏅</div>
+          <h2>Qual é seu objetivo principal?</h2>
+          <div class="goal-options">
+            <button class="goal-btn" data-goal="notas">📈 Melhorar as notas</button>
+            <button class="goal-btn" data-goal="vestibular">🎓 Me preparar para o vestibular</button>
+            <button class="goal-btn" data-goal="idioma">🌐 Aprender um idioma</button>
+            <button class="goal-btn" data-goal="disciplina">⏱️ Criar disciplina de estudos</button>
+            <button class="goal-btn" data-goal="curiosidade">🔍 Aprender por curiosidade</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SCREEN: GERANDO ROTINA ===== -->
+  <div id="screen-gerando" class="screen">
+    <div class="gerando-content">
+      <div class="ai-animation">
+        <div class="ai-ring r1"></div>
+        <div class="ai-ring r2"></div>
+        <div class="ai-ring r3"></div>
+        <div class="ai-core">🧠</div>
+      </div>
+      <h2>Criando seu plano personalizado...</h2>
+      <p>Nossa IA está analisando seu perfil para montar a rotina ideal!</p>
+      <div class="ai-steps">
+        <div class="ai-step done" id="ai-s1">✓ Analisando seu perfil</div>
+        <div class="ai-step" id="ai-s2">⏳ Identificando dificuldades</div>
+        <div class="ai-step" id="ai-s3">⏳ Criando trilha personalizada</div>
+        <div class="ai-step" id="ai-s4">⏳ Montando rotina de estudos</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SCREEN: DASHBOARD ===== -->
+  <div id="screen-dashboard" class="screen app-screen">
+    <!-- Top Bar -->
+    <header class="app-header">
+      <div class="header-left">
+        <div class="user-avatar" id="dash-avatar" onclick="goTo('screen-perfil')">
+          <span id="dash-avatar-letter">A</span>
+        </div>
+        <div class="header-greet">
+          <span class="greet-sub">Olá, 👋</span>
+          <span class="greet-name" id="dash-user-name">Estudante</span>
+        </div>
+      </div>
+      <div class="header-right">
+        <div class="xp-chip">⭐ <span id="dash-xp">1250</span> XP</div>
+        <button class="notif-btn" id="btn-notif">🔔<span class="notif-dot"></span></button>
+      </div>
+    </header>
+
+    <!-- Subject Filter -->
+    <nav class="subject-nav" id="subject-nav">
+      <button class="subj-filter active" data-filter="all">Todos</button>
+      <button class="subj-filter" data-filter="matematica">➗ Matemática</button>
+      <button class="subj-filter" data-filter="portugues">📖 Português</button>
+      <button class="subj-filter" data-filter="ciencias">🔬 Ciências</button>
+      <button class="subj-filter" data-filter="ingles">🇬🇧 Inglês</button>
+      <button class="subj-filter" data-filter="historia">🏛️ História</button>
+      <button class="subj-filter" data-filter="arte">🎨 Arte</button>
+      <button class="subj-filter" data-filter="filosofia">🤔 Filosofia</button>
+      <button class="subj-filter" data-filter="edfísica">🏃 Ed. Física</button>
+      <button class="subj-filter" data-filter="idiomas">🌐 Idiomas</button>
+      <button class="subj-filter" data-filter="fisica">⚡ Física</button>
+      <button class="subj-filter" data-filter="quimica">🧪 Química</button>
+      <button class="subj-filter" data-filter="biologia">🧬 Biologia</button>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="app-main" id="dash-main">
+      <!-- Streak Card -->
+      <div class="streak-card">
+        <div class="streak-left">
+          <span class="streak-fire">🔥</span>
+          <div>
+            <span class="streak-num" id="dash-streak">7</span>
+            <span class="streak-label">dias seguidos!</span>
+          </div>
+        </div>
+        <div class="streak-right">
+          <div class="streak-dots">
+            <span class="sd done">S</span>
+            <span class="sd done">T</span>
+            <span class="sd done">Q</span>
+            <span class="sd done">Q</span>
+            <span class="sd done">S</span>
+            <span class="sd done">S</span>
+            <span class="sd today">D</span>
+          </div>
+          <p>Continue assim! 💪</p>
+        </div>
+      </div>
+
+      <!-- Daily Goal -->
+      <div class="section-title-row">
+        <h3>📅 Meta de hoje</h3>
+        <span class="see-all" onclick="goTo('screen-aulas')">Ver tudo →</span>
+      </div>
+      <div class="today-goals">
+        <div class="goal-card done-card">
+          <div class="goal-subject">➗ Matemática</div>
+          <div class="goal-task">Frações – Exercícios</div>
+          <div class="goal-status done-status">Concluído ✓</div>
+        </div>
+        <div class="goal-card">
+          <div class="goal-subject">📖 Português</div>
+          <div class="goal-task">Concordância Verbal – Aula</div>
+          <div class="goal-status">30 min</div>
+        </div>
+        <div class="goal-card">
+          <div class="goal-subject">🇬🇧 Inglês</div>
+          <div class="goal-task">Vocabulário – Exercícios</div>
+          <div class="goal-status">20 min</div>
+        </div>
+      </div>
+
+      <!-- Continue Study -->
+      <div class="section-title-row">
+        <h3>▶️ Continue de onde parou</h3>
+      </div>
+      <div class="continue-card" onclick="goTo('screen-aulas')">
+        <div class="continue-thumb">📐</div>
+        <div class="continue-info">
+          <h4>Geometria Plana</h4>
+          <p>Triângulos e suas propriedades</p>
+          <div class="continue-bar">
+            <div class="continue-fill" style="width:65%"></div>
+          </div>
+          <span class="continue-pct">65% concluído</span>
+        </div>
+        <button class="btn btn-primary btn-sm">▶</button>
+      </div>
+
+      <!-- Recommended -->
+      <div class="section-title-row">
+        <h3>⚡ Recomendado para você</h3>
+      </div>
+      <div class="cards-row">
+        <div class="lesson-card" onclick="goTo('screen-aulas')">
+          <div class="lc-thumb">📊</div>
+          <div class="lc-tag">Matemática</div>
+          <h4>Estatística Básica</h4>
+          <p>Média, moda e mediana</p>
+          <div class="lc-meta"><span>⭐ 30 XP</span><span>20 min</span></div>
+        </div>
+        <div class="lesson-card" onclick="goTo('screen-aulas')">
+          <div class="lc-thumb">✍️</div>
+          <div class="lc-tag">Português</div>
+          <h4>Redação Nota 1000</h4>
+          <p>Estrutura e Argumentação</p>
+          <div class="lc-meta"><span>⭐ 40 XP</span><span>35 min</span></div>
+        </div>
+        <div class="lesson-card" onclick="goTo('screen-aulas')">
+          <div class="lc-thumb">🌐</div>
+          <div class="lc-tag">Inglês</div>
+          <h4>Phrasal Verbs</h4>
+          <p>Os mais usados no dia a dia</p>
+          <div class="lc-meta"><span>⭐ 25 XP</span><span>15 min</span></div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Bottom Nav -->
+    <nav class="bottom-nav">
+      <button class="nav-item active" data-screen="screen-dashboard" onclick="navTo(this,'screen-dashboard')">
+        <span class="nav-icon">🏠</span><span class="nav-label">Início</span>
+      </button>
+      <button class="nav-item" data-screen="screen-aulas" onclick="navTo(this,'screen-aulas')">
+        <span class="nav-icon">📚</span><span class="nav-label">Aulas</span>
+      </button>
+      <button class="nav-item" data-screen="screen-flashcards" onclick="navTo(this,'screen-flashcards')">
+        <span class="nav-icon">🃏</span><span class="nav-label">Flash Cards</span>
+      </button>
+      <button class="nav-item" data-screen="screen-desafios" onclick="navTo(this,'screen-desafios')">
+        <span class="nav-icon">⚡</span><span class="nav-label">Desafios</span>
+      </button>
+      <button class="nav-item" data-screen="screen-perfil" onclick="navTo(this,'screen-perfil')">
+        <span class="nav-icon">👤</span><span class="nav-label">Perfil</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- ===== SCREEN: AULAS ===== -->
+  <div id="screen-aulas" class="screen app-screen">
+    <header class="app-header">
+      <div class="header-left">
+        <button class="btn-back-sm" onclick="navBack()">←</button>
+        <h2 class="screen-title">Aulas</h2>
+      </div>
+      <div class="header-right">
+        <span class="xp-chip">⭐ <span id="aulas-xp">1250</span> XP</span>
+      </div>
+    </header>
+    <nav class="subject-nav" style="margin-bottom: 0;">
+      <button class="grade-tab subj-filter active" data-grade="6ano">6º Ano</button>
+      <button class="grade-tab subj-filter" data-grade="7ano">7º Ano</button>
+      <button class="grade-tab subj-filter" data-grade="8ano">8º Ano</button>
+      <button class="grade-tab subj-filter" data-grade="9ano">9º Ano</button>
+    </nav>
+    <nav class="subject-nav" style="border-top: none; padding-top: 0;">
+      <button class="subj-filter active" data-filter="all">Todos</button>
+      <button class="subj-filter" data-filter="matematica">➗ Mat</button>
+      <button class="subj-filter" data-filter="portugues">📖 Port</button>
+      <button class="subj-filter" data-filter="ciencias">🔬 Ciên</button>
+      <button class="subj-filter" data-filter="ingles">🇬🇧 Ing</button>
+      <button class="subj-filter" data-filter="historia">🏛️ Hist</button>
+      <button class="subj-filter" data-filter="arte">🎨 Art</button>
+      <button class="subj-filter" data-filter="filosofia">🤔 Filo</button>
+      <button class="subj-filter" data-filter="edfísica">🏃 EdFi</button>
+      <button class="subj-filter" data-filter="idiomas">🌐 Idio</button>
+      <button class="subj-filter" data-filter="fisica">⚡ Fis</button>
+      <button class="subj-filter" data-filter="quimica">🧪 Qui</button>
+      <button class="subj-filter" data-filter="biologia">🧬 Bio</button>
+    </nav>
+    <main class="app-main">
+      <!-- ===== AI TUTOR BANNER ===== -->
+      <div id="ai-tutor-banner" class="ai-tutor-banner hidden" onclick="openAiTutorFromBanner()">
+        <div class="ai-banner-content">
+          <div class="ai-banner-avatar">
+            <span class="ai-avatar-emoji">🦉</span>
+            <span class="ai-avatar-badge">🤖</span>
+          </div>
+          <div class="ai-banner-info">
+            <h4>Estude com seu Tutor IA de <span id="ai-banner-subject">Matemática</span>! ⚡</h4>
+            <p>Tire dúvidas, fale suas dificuldades ou treine com um quiz.</p>
+          </div>
+          <button class="btn btn-primary btn-sm btn-bounce">Conversar 💬</button>
+        </div>
+      </div>
+
+      <!-- 6º ANO -->
+      <div id="content-6ano" class="grade-content" style="display:block;">
+        <div class="trilha-section">
+        <div class="trilha-header">
+          <h3>🗺️ Trilha: Matemática Básica</h3>
+          <span class="trilha-level">Nível 3</span>
+        </div>
+        <div class="trilha-path">
+          <div class="trilha-node completed" onclick="openLesson('Frações','matematica')">
+            <div class="tn-icon">➗</div>
+            <span>Frações</span>
+          </div>
+          <div class="trilha-line done"></div>
+          <div class="trilha-node completed" onclick="openLesson('Decimais','matematica')">
+            <div class="tn-icon">🔢</div>
+            <span>Decimais</span>
+          </div>
+          <div class="trilha-line done"></div>
+          <div class="trilha-node current" onclick="openLesson('Geometria','matematica')">
+            <div class="tn-icon">📐</div>
+            <span>Geometria</span>
+          </div>
+          <div class="trilha-line"></div>
+          <div class="trilha-node locked">
+            <div class="tn-icon">🔒</div>
+            <span>Álgebra</span>
+          </div>
+          <div class="trilha-line"></div>
+          <div class="trilha-node locked">
+            <div class="tn-icon">🔒</div>
+            <span>Estatística</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-title-row" style="margin-top:24px">
+        <h3>📋 Todas as aulas</h3>
+        <button class="filter-btn">🔍 Filtrar</button>
+      </div>
+      <div class="lessons-list">
+        <div class="ll-item" data-subject="matematica" onclick="openLesson('Fração','matematica')">
+          <div class="ll-thumb mat">➗</div>
+          <div class="ll-info">
+            <h4>Frações</h4>
+            <p>Operações básicas com frações</p>
+          </div>
+          <div class="ll-right"><span class="ll-xp">+30 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+        </div>
+        <div class="ll-item" data-subject="matematica" onclick="openLesson('Potenciação','matematica')">
+          <div class="ll-thumb mat">2³</div>
+          <div class="ll-info">
+            <h4>Potenciação</h4>
+            <p>Bases, expoentes e potências</p>
+          </div>
+          <div class="ll-right"><span class="ll-xp">+35 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+        </div>
+        <div class="ll-item" data-subject="portugues" onclick="openLesson('Substantivos','portugues')">
+          <div class="ll-thumb port">📝</div>
+          <div class="ll-info">
+            <h4>Substantivos</h4>
+            <p>Próprios, comuns e abstratos</p>
+          </div>
+          <div class="ll-right"><span class="ll-xp">+25 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+        </div>
+        <div class="ll-item" data-subject="ciencias" onclick="openLesson('Sistema Solar','ciencias')">
+          <div class="ll-thumb cien">🪐</div>
+          <div class="ll-info">
+            <h4>Sistema Solar</h4>
+            <p>Planetas e corpos celestes</p>
+          </div>
+          <div class="ll-right"><span class="ll-xp">+40 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+        </div>
+        <div class="ll-item" data-subject="historia" onclick="openLesson('Pré-História','historia')">
+          <div class="ll-thumb hist">🦴</div>
+          <div class="ll-info">
+            <h4>Pré-História</h4>
+            <p>Paleolítico e Neolítico</p>
+          </div>
+          <div class="ll-right"><span class="ll-xp">+30 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+        </div>
+        <div class="ll-item" data-subject="geografia" onclick="openLesson('Mapas','geografia')">
+          <div class="ll-thumb geog">🗺️</div>
+          <div class="ll-info">
+            <h4>Leitura de Mapas</h4>
+            <p>Legendas, escalas e símbolos</p>
+          </div>
+          <div class="ll-right"><span class="ll-xp">+25 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+        </div>
+        <div class="ll-item" data-subject="idiomas" onclick="openLesson('Italiano: Saluti','idiomas')">
+          <div class="ll-thumb idio">🇮🇹</div>
+          <div class="ll-info">
+            <h4>Italiano: Saluti</h4>
+            <p>Ciao, Buongiorno e mais</p>
+          </div>
+          <div class="ll-right"><span class="ll-xp">+20 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+        </div>
+        <div class="ll-item" data-subject="idiomas" onclick="openLesson('Japonês: Hiragana','idiomas')">
+          <div class="ll-thumb idio">🇯🇵</div>
+          <div class="ll-info">
+            <h4>Japonês: Hiragana</h4>
+            <p>O alfabeto básico do Japão</p>
+          </div>
+          <div class="ll-right"><span class="ll-xp">+45 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+        </div>
+        <div class="ll-item" data-subject="idiomas" onclick="openLesson('Coreano: Alfabeto','idiomas')">
+          <div class="ll-thumb idio">🇰🇷</div>
+          <div class="ll-info">
+            <h4>Coreano: Hangul</h4>
+            <p>Aprenda as vogais e consoantes</p>
+          </div>
+          <div class="ll-right"><span class="ll-xp">+40 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+        </div>
+        <div class="ll-item" data-subject="arte" onclick="openLesson('Arte na Pré-História','arte')">
+          <div class="ll-thumb arte">🎨</div>
+          <div class="ll-info">
+            <h4>Arte na Pré-História</h4>
+            <p>Pinturas rupestres e significados</p>
+          </div>
+          <div class="ll-right"><span class="ll-xp">+25 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+        </div>
+        <div class="ll-item" data-subject="filosofia" onclick="openLesson('Introdução à Filosofia','filosofia')">
+          <div class="ll-thumb filosofia">🤔</div>
+          <div class="ll-info">
+            <h4>Introdução à Filosofia</h4>
+            <p>O que é filosofar e a curiosidade</p>
+          </div>
+          <div class="ll-right"><span class="ll-xp">+30 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+        </div>
+        <div class="ll-item" data-subject="edfísica" onclick="openLesson('Alongamento e Postura','edfísica')">
+          <div class="ll-thumb edfísica">🏃</div>
+          <div class="ll-info">
+            <h4>Alongamento e Postura</h4>
+            <p>Exercícios para o bem-estar diário</p>
+          </div>
+          <div class="ll-right"><span class="ll-xp">+20 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+        </div>
+        </div>
+      </div>
+
+      <!-- 7º ANO -->
+      <div id="content-7ano" class="grade-content" style="display:none;">
+        <div class="section-title-row" style="margin-top:24px">
+          <h3>📋 Aulas - 7º Ano</h3>
+        </div>
+        <div class="lessons-list">
+          <div class="ll-item" data-subject="matematica" onclick="openLesson('Regra de Três','matematica')">
+            <div class="ll-thumb mat">⚖️</div>
+            <div class="ll-info">
+              <h4>Regra de Três</h4>
+              <p>Simples e composta</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+35 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="portugues" onclick="openLesson('Verbos','portugues')">
+            <div class="ll-thumb port">🗣️</div>
+            <div class="ll-info">
+              <h4>Tempos Verbais</h4>
+              <p>Presente, Passado e Futuro</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+30 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="ciencias" onclick="openLesson('Ecossistemas','ciencias')">
+            <div class="ll-thumb cien">🌿</div>
+            <div class="ll-info">
+              <h4>Biomas Brasileiros</h4>
+              <p>Amazônia, Cerrado e mais</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+40 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="historia" onclick="openLesson('Grandes Navegações','historia')">
+            <div class="ll-thumb hist">⛵</div>
+            <div class="ll-info">
+              <h4>Grandes Navegações</h4>
+              <p>Portugal e Espanha nos mares</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+35 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="idiomas" onclick="openLesson('Espanhol: Verbos','idiomas')">
+            <div class="ll-thumb idio">🇪🇸</div>
+            <div class="ll-info">
+              <h4>Espanhol: Verbos Ser/Estar</h4>
+              <p>Fundamentos da língua espanhola</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+25 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="idiomas" onclick="openLesson('Alemão: Básicos','idiomas')">
+            <div class="ll-thumb idio">🇩🇪</div>
+            <div class="ll-info">
+              <h4>Alemão: Begrüßung</h4>
+              <p>Saudações básicas em Alemão</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+30 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="idiomas" onclick="openLesson('Chinês: Pinyin','idiomas')">
+            <div class="ll-thumb idio">🇨🇳</div>
+            <div class="ll-info">
+              <h4>Chinês: Pinyin</h4>
+              <p>Os tons e a fonética chinesa</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+50 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="arte" onclick="openLesson('Arte Indígena Brasileira','arte')">
+            <div class="ll-thumb arte">🏺</div>
+            <div class="ll-info">
+              <h4>Arte Indígena</h4>
+              <p>Cerâmicas, pinturas e plumagem</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+30 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="filosofia" onclick="openLesson('Mito vs Razão','filosofia')">
+            <div class="ll-thumb filosofia">⚡</div>
+            <div class="ll-info">
+              <h4>Mitos vs Razão</h4>
+              <p>A transição do pensamento mitológico</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+35 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="edfísica" onclick="openLesson('Esportes Coletivos','edfísica')">
+            <div class="ll-thumb edfísica">⚽</div>
+            <div class="ll-info">
+              <h4>Esportes Coletivos</h4>
+              <p>Trabalho em equipe e regras básicas</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+25 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8º ANO -->
+      <div id="content-8ano" class="grade-content" style="display:none;">
+        <div class="section-title-row" style="margin-top:24px">
+          <h3>📋 Aulas - 8º Ano</h3>
+        </div>
+        <div class="lessons-list">
+          <div class="ll-item" data-subject="matematica" onclick="openLesson('Equações','matematica')">
+            <div class="ll-thumb mat">x=y</div>
+            <div class="ll-info">
+              <h4>Equações do 1º Grau</h4>
+              <p>Encontrando o valor de X</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+35 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="portugues" onclick="openLesson('Sintaxe','portugues')">
+            <div class="ll-thumb port">🗣️</div>
+            <div class="ll-info">
+              <h4>Análise Sintática</h4>
+              <p>Sujeito, predicado e complementos</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+30 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="historia" onclick="openLesson('Iluminismo','historia')">
+            <div class="ll-thumb hist">💡</div>
+            <div class="ll-info">
+              <h4>Iluminismo</h4>
+              <p>O século das luzes e a razão</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+40 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="geografia" onclick="openLesson('Globalização','geografia')">
+            <div class="ll-thumb geog">🌐</div>
+            <div class="ll-info">
+              <h4>Globalização</h4>
+              <p>O mundo conectado</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+35 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="idiomas" onclick="openLesson('Italiano: Cibo','idiomas')">
+            <div class="ll-thumb idio">🍝</div>
+            <div class="ll-info">
+              <h4>Italiano: Cibo</h4>
+              <p>Pizza, Pasta e vocabulário</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+30 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="idiomas" onclick="openLesson('Japonês: Kanji','idiomas')">
+            <div class="ll-thumb idio">🏯</div>
+            <div class="ll-info">
+              <h4>Japonês: Kanji</h4>
+              <p>Ideogramas básicos</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+50 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="idiomas" onclick="openLesson('Coreano: Comida','idiomas')">
+            <div class="ll-thumb idio">🍱</div>
+            <div class="ll-info">
+              <h4>Coreano: Comida</h4>
+              <p>Kimchi, Bibimbap e nomes</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+35 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="arte" onclick="openLesson('Renascimento Artístico','arte')">
+            <div class="ll-thumb arte">🎨</div>
+            <div class="ll-info">
+              <h4>Renascimento Artístico</h4>
+              <p>Da Vinci, Michelangelo e proporções</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+40 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="filosofia" onclick="openLesson('Sócrates e o Conhecimento','filosofia')">
+            <div class="ll-thumb filosofia">🏛️</div>
+            <div class="ll-info">
+              <h4>Sócrates e o Conhecimento</h4>
+              <p>Só sei que nada sei e a maiêutica</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+40 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="edfísica" onclick="openLesson('Alimentação Saudável','edfísica')">
+            <div class="ll-thumb edfísica">🍎</div>
+            <div class="ll-info">
+              <h4>Nutrição e Exercício</h4>
+              <p>Como a alimentação afeta seu rendimento</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+30 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 9º ANO -->
+      <div id="content-9ano" class="grade-content" style="display:none;">
+        <div class="section-title-row" style="margin-top:24px">
+          <h3>📋 Aulas - 9º Ano</h3>
+        </div>
+        <div class="lessons-list">
+          <div class="ll-item" data-subject="matematica" onclick="openLesson('Bhaskara','matematica')">
+            <div class="ll-thumb mat">±</div>
+            <div class="ll-info">
+              <h4>Fórmula de Bhaskara</h4>
+              <p>Equações do 2º Grau</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+45 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="fisica" onclick="openLesson('Leis de Newton','fisica')">
+            <div class="ll-thumb fis">🍎</div>
+            <div class="ll-info">
+              <h4>Leis de Newton</h4>
+              <p>Inércia, Dinâmica e Ação/Reação</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+40 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="quimica" onclick="openLesson('Tabela Periódica','quimica')">
+            <div class="ll-thumb qui">🧪</div>
+            <div class="ll-info">
+              <h4>Tabela Periódica</h4>
+              <p>Elementos, famílias e períodos</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+40 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="biologia" onclick="openLesson('Genética','biologia')">
+            <div class="ll-thumb bio">🧬</div>
+            <div class="ll-info">
+              <h4>Genética Básica</h4>
+              <p>DNA, Genes e Hereditariedade</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+45 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="historia" onclick="openLesson('Guerra Fria','historia')">
+            <div class="ll-thumb hist">🚀</div>
+            <div class="ll-info">
+              <h4>Guerra Fria</h4>
+              <p>EUA vs URSS: A corrida espacial</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+45 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="idiomas" onclick="openLesson('Chinês: Negócios','idiomas')">
+            <div class="ll-thumb idio">💼</div>
+            <div class="ll-info">
+              <h4>Chinês para Negócios</h4>
+              <p>Vocabulário corporativo</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+60 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="idiomas" onclick="openLesson('Espanhol: Pretérito','idiomas')">
+            <div class="ll-thumb idio">📖</div>
+            <div class="ll-info">
+              <h4>Espanhol: Pretérito</h4>
+              <p>Falando do passado</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+35 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="idiomas" onclick="openLesson('Japonês: Sobrevivência','idiomas')">
+            <div class="ll-thumb idio">🍱</div>
+            <div class="ll-info">
+              <h4>Japonês: Sobrevivência</h4>
+              <p>Frases essenciais para viagem</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+50 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="arte" onclick="openLesson('Arte Moderna','arte')">
+            <div class="ll-thumb arte">🖼️</div>
+            <div class="ll-info">
+              <h4>Arte Moderna no Brasil</h4>
+              <p>Semana de Arte Moderna de 1922</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+45 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="filosofia" onclick="openLesson('Ética e Moral','filosofia')">
+            <div class="ll-thumb filosofia">⚖️</div>
+            <div class="ll-info">
+              <h4>Ética e Cidadania</h4>
+              <p>Diferença entre moral e ética</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+45 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+          <div class="ll-item" data-subject="edfísica" onclick="openLesson('O Corpo em Movimento','edfísica')">
+            <div class="ll-thumb edfísica">🏋️</div>
+            <div class="ll-info">
+              <h4>Fisiologia do Exercício</h4>
+              <p>Músculos, batimentos e oxigenação</p>
+            </div>
+            <div class="ll-right"><span class="ll-xp">+35 XP</span><button class="btn btn-primary btn-xs">▶</button></div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <nav class="bottom-nav">
+      <button class="nav-item" data-screen="screen-dashboard" onclick="navTo(this,'screen-dashboard')">
+        <span class="nav-icon">🏠</span><span class="nav-label">Início</span>
+      </button>
+      <button class="nav-item active" data-screen="screen-aulas" onclick="navTo(this,'screen-aulas')">
+        <span class="nav-icon">📚</span><span class="nav-label">Aulas</span>
+      </button>
+      <button class="nav-item" data-screen="screen-flashcards" onclick="navTo(this,'screen-flashcards')">
+        <span class="nav-icon">🃏</span><span class="nav-label">Flash Cards</span>
+      </button>
+      <button class="nav-item" data-screen="screen-desafios" onclick="navTo(this,'screen-desafios')">
+        <span class="nav-icon">⚡</span><span class="nav-label">Desafios</span>
+      </button>
+      <button class="nav-item" data-screen="screen-perfil" onclick="navTo(this,'screen-perfil')">
+        <span class="nav-icon">👤</span><span class="nav-label">Perfil</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- ===== SCREEN: AULA PLAYER ===== -->
+  <div id="screen-aula-player" class="screen app-screen">
+    <header class="player-header">
+      <button class="btn-back-sm" onclick="goBack()">←</button>
+      <div class="player-progress-bar">
+        <div class="player-fill" id="player-fill" style="width:0%"></div>
+      </div>
+      <button class="btn-icon" onclick="toggleFavorite(this)">🤍</button>
+    </header>
+    <main class="app-main player-main">
+      <div class="player-subject-tag" id="player-subject-tag">Matemática</div>
+      <h2 id="player-lesson-title">Geometria Plana</h2>
+      <p id="player-lesson-sub">Triângulos e suas propriedades</p>
+
+      <div class="video-thumb" id="player-video">
+        <div class="video-play-btn">▶</div>
+        <span>Clique para reproduzir a aula</span>
+      </div>
+
+      <div class="lesson-content">
+        <h3>📖 Resumo da aula</h3>
+        <p>Um triângulo é um polígono de três lados. Existem diferentes tipos de triângulos classificados de acordo com seus ângulos e lados...</p>
+        <div class="info-box">
+          <strong>💡 Dica importante:</strong> A soma dos ângulos internos de qualquer triângulo é sempre <strong>180°</strong>!
+        </div>
+        <h3>📝 Pontos-chave</h3>
+        <ul class="key-points">
+          <li>✅ Triângulo equilátero: 3 lados iguais</li>
+          <li>✅ Triângulo isósceles: 2 lados iguais</li>
+          <li>✅ Triângulo escaleno: 3 lados diferentes</li>
+          <li>✅ Triângulo retângulo: tem um ângulo de 90°</li>
+        </ul>
+      </div>
+
+      <div class="player-actions">
+        <button class="btn btn-outline" onclick="startQuizFromLesson()">✏️ Fazer exercícios</button>
+        <button class="btn btn-primary" onclick="completeLesson()">Concluir aula +30 XP</button>
+      </div>
+    </main>
+  </div>
+
+  <!-- ===== SCREEN: EXERCÍCIOS ===== -->
+  <div id="screen-exercicios" class="screen app-screen">
+    <header class="app-header">
+      <div class="header-left">
+        <button class="btn-back-sm" onclick="navBack()">←</button>
+        <h2 class="screen-title">Exercícios</h2>
+      </div>
+      <div class="header-right">
+        <div class="xp-chip">⭐ <span>1250</span> XP</div>
+      </div>
+    </header>
+    <main class="app-main" id="quiz-container">
+      <div class="quiz-header">
+        <div class="quiz-subject">📐 Geometria Plana</div>
+        <div class="quiz-meta">
+          <span id="quiz-q-num">Questão 1 de 5</span>
+          <div class="quiz-timer">⏱️ <span id="quiz-timer">30</span>s</div>
+        </div>
+        <div class="quiz-progress">
+          <div class="quiz-prog-fill" id="quiz-prog-fill" style="width:20%"></div>
+        </div>
+      </div>
+
+      <div id="quiz-area">
+        <div class="question-card" id="question-card">
+          <p class="question-text" id="question-text">Qual é a soma dos ângulos internos de um triângulo?</p>
+          <div class="options-grid" id="options-grid">
+            <button class="opt-answer" data-correct="true" onclick="answerQ(this)">180°</button>
+            <button class="opt-answer" onclick="answerQ(this)">90°</button>
+            <button class="opt-answer" onclick="answerQ(this)">360°</button>
+            <button class="opt-answer" onclick="answerQ(this)">270°</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="quiz-result" class="quiz-result hidden">
+        <div class="result-icon" id="result-icon">🎉</div>
+        <h2 id="result-title">Parabéns!</h2>
+        <p id="result-msg">Você acertou 4 de 5 questões!</p>
+        <div class="result-xp">+<span id="result-xp">80</span> XP ganhos! ⭐</div>
+        <div class="result-actions">
+          <button class="btn btn-outline" onclick="restartQuiz()">🔄 Tentar novamente</button>
+          <button class="btn btn-primary" onclick="navTo(document.querySelector('[data-screen=screen-aulas]'),'screen-aulas')">📚 Mais aulas</button>
+        </div>
+      </div>
+    </main>
+    <nav class="bottom-nav">
+      <button class="nav-item" data-screen="screen-dashboard" onclick="navTo(this,'screen-dashboard')">
+        <span class="nav-icon">🏠</span><span class="nav-label">Início</span>
+      </button>
+      <button class="nav-item" data-screen="screen-aulas" onclick="navTo(this,'screen-aulas')">
+        <span class="nav-icon">📚</span><span class="nav-label">Aulas</span>
+      </button>
+      <button class="nav-item" data-screen="screen-flashcards" onclick="navTo(this,'screen-flashcards')">
+        <span class="nav-icon">🃏</span><span class="nav-label">Flash Cards</span>
+      </button>
+      <button class="nav-item" data-screen="screen-desafios" onclick="navTo(this,'screen-desafios')">
+        <span class="nav-icon">⚡</span><span class="nav-label">Desafios</span>
+      </button>
+      <button class="nav-item" data-screen="screen-perfil" onclick="navTo(this,'screen-perfil')">
+        <span class="nav-icon">👤</span><span class="nav-label">Perfil</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- ===== SCREEN: PROGRESSO ===== -->
+  <div id="screen-progresso" class="screen app-screen">
+    <header class="app-header">
+      <div class="header-left">
+        <h2 class="screen-title">Meu Progresso 📈</h2>
+      </div>
+      <div class="header-right">
+        <div class="xp-chip">⭐ <span>1250</span> XP</div>
+      </div>
+    </header>
+    <main class="app-main">
+      <!-- Level Card -->
+      <div class="level-card">
+        <div class="level-avatar">
+          <span id="prog-avatar-letter">A</span>
+          <div class="level-badge">5</div>
+        </div>
+        <div class="level-info">
+          <h3 id="prog-user-name">Estudante</h3>
+          <p>Explorador do Conhecimento 🌟</p>
+          <div class="level-bar-wrap">
+            <div class="level-bar"><div class="level-fill" style="width:72%"></div></div>
+            <span class="level-pct">1250 / 1750 XP</span>
+          </div>
+          <p class="next-level">Nível 6 em breve! 🚀</p>
+        </div>
+      </div>
+
+      <!-- Stats Row -->
+      <div class="stats-row">
+        <div class="stat-card">
+          <div class="stat-icon">🔥</div>
+          <div class="stat-num" id="stat-streak">7</div>
+          <div class="stat-label">Dias streak</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">📚</div>
+          <div class="stat-num">23</div>
+          <div class="stat-label">Aulas feitas</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">✏️</div>
+          <div class="stat-num">148</div>
+          <div class="stat-label">Exercícios</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">⭐</div>
+          <div class="stat-num">1250</div>
+          <div class="stat-label">Total XP</div>
+        </div>
+      </div>
+
+      <!-- Weekly Chart -->
+      <div class="chart-card">
+        <h3>📊 Atividade desta semana</h3>
+        <div class="bar-chart">
+          <div class="bar-col"><div class="bar-bar" style="height:40%"></div><span>S</span></div>
+          <div class="bar-col"><div class="bar-bar" style="height:65%"></div><span>T</span></div>
+          <div class="bar-col"><div class="bar-bar" style="height:50%"></div><span>Q</span></div>
+          <div class="bar-col"><div class="bar-bar" style="height:90%"></div><span>Q</span></div>
+          <div class="bar-col"><div class="bar-bar" style="height:75%"></div><span>S</span></div>
+          <div class="bar-col"><div class="bar-bar" style="height:30%"></div><span>S</span></div>
+          <div class="bar-col today-bar"><div class="bar-bar" style="height:55%"></div><span>D</span></div>
+        </div>
+      </div>
+
+      <!-- Achievements -->
+      <div class="section-title-row">
+        <h3>🏆 Conquistas</h3>
+        <span class="see-all">Ver todas →</span>
+      </div>
+      <div class="achievements-grid">
+        <div class="achievement unlocked">
+          <div class="ach-icon">🔥</div>
+          <span>7 dias seguidos</span>
+        </div>
+        <div class="achievement unlocked">
+          <div class="ach-icon">🎯</div>
+          <span>Primeira aula</span>
+        </div>
+        <div class="achievement unlocked">
+          <div class="ach-icon">💯</div>
+          <span>Nota perfeita</span>
+        </div>
+        <div class="achievement unlocked">
+          <div class="ach-icon">⚡</div>
+          <span>Maratonista</span>
+        </div>
+        <div class="achievement locked">
+          <div class="ach-icon">🦉</div>
+          <span>Mestre Coruja</span>
+        </div>
+        <div class="achievement locked">
+          <div class="ach-icon">🌟</div>
+          <span>Lenda</span>
+        </div>
+      </div>
+
+      <!-- Subject Progress -->
+      <div class="section-title-row" style="margin-top:20px">
+        <h3>📚 Progresso por matéria</h3>
+      </div>
+      <div class="subject-progress-list">
+        <div class="sp-item">
+          <div class="sp-left">
+            <span class="sp-emoji">➗</span>
+            <span class="sp-name">Matemática</span>
+          </div>
+          <div class="sp-bar-wrap">
+            <div class="sp-bar"><div class="sp-fill sp-mat" style="width:65%"></div></div>
+            <span class="sp-pct">65%</span>
+          </div>
+        </div>
+        <div class="sp-item">
+          <div class="sp-left">
+            <span class="sp-emoji">📖</span>
+            <span class="sp-name">Português</span>
+          </div>
+          <div class="sp-bar-wrap">
+            <div class="sp-bar"><div class="sp-fill sp-port" style="width:40%"></div></div>
+            <span class="sp-pct">40%</span>
+          </div>
+        </div>
+        <div class="sp-item">
+          <div class="sp-left">
+            <span class="sp-emoji">🇬🇧</span>
+            <span class="sp-name">Inglês</span>
+          </div>
+          <div class="sp-bar-wrap">
+            <div class="sp-bar"><div class="sp-fill sp-ing" style="width:52%"></div></div>
+            <span class="sp-pct">52%</span>
+          </div>
+        </div>
+        <div class="sp-item">
+          <div class="sp-left">
+            <span class="sp-emoji">🔬</span>
+            <span class="sp-name">Ciências</span>
+          </div>
+          <div class="sp-bar-wrap">
+            <div class="sp-bar"><div class="sp-fill sp-cien" style="width:28%"></div></div>
+            <span class="sp-pct">28%</span>
+          </div>
+        </div>
+      </div>
+    </main>
+    <nav class="bottom-nav">
+      <button class="nav-item" data-screen="screen-dashboard" onclick="navTo(this,'screen-dashboard')">
+        <span class="nav-icon">🏠</span><span class="nav-label">Início</span>
+      </button>
+      <button class="nav-item" data-screen="screen-aulas" onclick="navTo(this,'screen-aulas')">
+        <span class="nav-icon">📚</span><span class="nav-label">Aulas</span>
+      </button>
+      <button class="nav-item" data-screen="screen-flashcards" onclick="navTo(this,'screen-flashcards')">
+        <span class="nav-icon">🃏</span><span class="nav-label">Flash Cards</span>
+      </button>
+      <button class="nav-item" data-screen="screen-desafios" onclick="navTo(this,'screen-desafios')">
+        <span class="nav-icon">⚡</span><span class="nav-label">Desafios</span>
+      </button>
+      <button class="nav-item active" data-screen="screen-perfil" onclick="navTo(this,'screen-perfil')">
+        <span class="nav-icon">👤</span><span class="nav-label">Perfil</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- ===== SCREEN: PERFIL ===== -->
+  <div id="screen-perfil" class="screen app-screen">
+    <div class="perfil-bg"></div>
+    <main class="app-main perfil-main">
+      <div class="perfil-hero">
+        <div class="perfil-avatar-wrap">
+          <div class="perfil-avatar" id="perf-avatar">
+            <span id="perf-avatar-letter">A</span>
+          </div>
+          <button class="avatar-edit-btn" onclick="openAvatarPicker()">✏️</button>
+        </div>
+        <h2 id="perf-user-name">Estudante</h2>
+        <p id="perf-user-email">estudante@email.com</p>
+        <div class="perfil-chips">
+          <span class="perf-chip">🏅 Nível 5</span>
+          <span class="perf-chip">⭐ 1250 XP</span>
+          <span class="perf-chip">🔥 7 dias</span>
+        </div>
+      </div>
+
+      <!-- Avatar Picker -->
+      <div class="avatar-picker hidden" id="avatar-picker">
+        <h4>Escolha seu avatar</h4>
+        <div class="avatar-options">
+          <button class="av-opt" onclick="selectAvatar('🦉','#7c3aed')">🦉</button>
+          <button class="av-opt" onclick="selectAvatar('🐯','#d97706')">🐯</button>
+          <button class="av-opt" onclick="selectAvatar('🦊','#ea580c')">🦊</button>
+          <button class="av-opt" onclick="selectAvatar('🐬','#0891b2')">🐬</button>
+          <button class="av-opt" onclick="selectAvatar('🦁','#ca8a04')">🦁</button>
+          <button class="av-opt" onclick="selectAvatar('🐧','#1d4ed8')">🐧</button>
+          <button class="av-opt" onclick="selectAvatar('🐸','#16a34a')">🐸</button>
+          <button class="av-opt" onclick="selectAvatar('🦋','#9333ea')">🦋</button>
+        </div>
+        <button class="btn btn-outline btn-sm" onclick="closeAvatarPicker()">Fechar</button>
+      </div>
+
+      <div class="perfil-info-card">
+        <h3>📋 Meus dados</h3>
+        <div class="info-row">
+          <span class="info-label">Nome</span>
+          <span class="info-val" id="perf-info-nome">Estudante</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">E-mail</span>
+          <span class="info-val" id="perf-info-email">estudante@email.com</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Turma</span>
+          <span class="info-val">9º ano – Ensino Fundamental</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Foco principal</span>
+          <span class="info-val">Matemática, Inglês</span>
+        </div>
+      </div>
+
+      <!-- Rotina -->
+      <div class="rotina-card">
+        <h3>⏰ Minha rotina de estudos</h3>
+        <div class="rotina-item">
+          <span>07:00 – 07:30</span>
+          <span>📖 Português</span>
+          <span class="rotina-status done">✓</span>
+        </div>
+        <div class="rotina-item">
+          <span>14:00 – 14:45</span>
+          <span>➗ Matemática</span>
+          <span class="rotina-status done">✓</span>
+        </div>
+        <div class="rotina-item">
+          <span>19:00 – 19:20</span>
+          <span>🇬🇧 Inglês</span>
+          <span class="rotina-status pending">⏳</span>
+        </div>
+        <button class="btn btn-outline btn-sm" style="margin-top:12px">✏️ Editar rotina</button>
+      </div>
+
+      <!-- Help Button -->
+      <button class="help-btn" onclick="openHelp()">
+        <span>🙋</span>
+        <div>
+          <strong>Pedir ajuda</strong>
+          <small>Conecte-se com um tutor agora</small>
+        </div>
+        <span>→</span>
+      </button>
+
+      <!-- Settings -->
+      <div class="settings-list">
+        <button class="setting-item" onclick="toggleNotif()">
+          <span>🔔 Notificações</span>
+          <div class="toggle active" id="toggle-notif"><div class="toggle-knob"></div></div>
+        </button>
+        <button class="setting-item">
+          <span>🌙 Modo escuro</span>
+          <div class="toggle" id="toggle-dark" onclick="toggleDark(event)"><div class="toggle-knob"></div></div>
+        </button>
+        <button class="setting-item">
+          <span>🌐 Idioma do app</span>
+          <span class="setting-val">Português →</span>
+        </button>
+        <button class="setting-item logout" onclick="logout()">
+          <span>🚪 Sair</span>
+        </button>
+      </div>
+    </main>
+    <nav class="bottom-nav">
+      <button class="nav-item" data-screen="screen-dashboard" onclick="navTo(this,'screen-dashboard')">
+        <span class="nav-icon">🏠</span><span class="nav-label">Início</span>
+      </button>
+      <button class="nav-item" data-screen="screen-aulas" onclick="navTo(this,'screen-aulas')">
+        <span class="nav-icon">📚</span><span class="nav-label">Aulas</span>
+      </button>
+      <button class="nav-item" data-screen="screen-flashcards" onclick="navTo(this,'screen-flashcards')">
+        <span class="nav-icon">🃏</span><span class="nav-label">Flash Cards</span>
+      </button>
+      <button class="nav-item" data-screen="screen-desafios" onclick="navTo(this,'screen-desafios')">
+        <span class="nav-icon">⚡</span><span class="nav-label">Desafios</span>
+      </button>
+      <button class="nav-item active" data-screen="screen-perfil" onclick="navTo(this,'screen-perfil')">
+        <span class="nav-icon">👤</span><span class="nav-label">Perfil</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- ===== SCREEN: FLASH CARDS ===== -->
+  <div id="screen-flashcards" class="screen app-screen">
+    <header class="app-header">
+      <div class="header-left">
+        <h2 class="screen-title">Flash Cards 🃏</h2>
+      </div>
+      <div class="header-right">
+        <div class="xp-chip">⭐ <span class="user-xp-display">1250</span> XP</div>
+      </div>
+    </header>
+    <main class="app-main">
+      <div class="section-title-row" style="margin-top:0">
+        <h3>🗂️ Escolha um Baralho</h3>
+      </div>
+      <div class="deck-grid">
+        <div class="deck-card" onclick="startFlashcardDeck('matematica')">
+          <span class="deck-emoji">➗</span>
+          <div class="deck-info">
+            <h4>Matemática</h4>
+            <p>Fórmulas, triângulos e regras</p>
+          </div>
+          <div class="deck-progress">
+            <span>5 cartões</span>
+            <span>⭐ +15 XP/cada</span>
+          </div>
+        </div>
+        <div class="deck-card" onclick="startFlashcardDeck('portugues')">
+          <span class="deck-emoji">📖</span>
+          <div class="deck-info">
+            <h4>Português</h4>
+            <p>Classes, sintaxe e regras</p>
+          </div>
+          <div class="deck-progress">
+            <span>5 cartões</span>
+            <span>⭐ +15 XP/cada</span>
+          </div>
+        </div>
+        <div class="deck-card" onclick="startFlashcardDeck('ciencias')">
+          <span class="deck-emoji">🔬</span>
+          <div class="deck-info">
+            <h4>Ciências</h4>
+            <p>Fotossíntese e ecossistemas</p>
+          </div>
+          <div class="deck-progress">
+            <span>5 cartões</span>
+            <span>⭐ +15 XP/cada</span>
+          </div>
+        </div>
+        <div class="deck-card" onclick="startFlashcardDeck('historia')">
+          <span class="deck-emoji">🏛️</span>
+          <div class="deck-info">
+            <h4>História</h4>
+            <p>Grandes fatos e eras</p>
+          </div>
+          <div class="deck-progress">
+            <span>5 cartões</span>
+            <span>⭐ +15 XP/cada</span>
+          </div>
+        </div>
+        <div class="deck-card" onclick="startFlashcardDeck('arte')">
+          <span class="deck-emoji">🎨</span>
+          <div class="deck-info">
+            <h4>Arte</h4>
+            <p>Períodos artísticos e conceitos</p>
+          </div>
+          <div class="deck-progress">
+            <span>5 cartões</span>
+            <span>⭐ +15 XP/cada</span>
+          </div>
+        </div>
+        <div class="deck-card" onclick="startFlashcardDeck('filosofia')">
+          <span class="deck-emoji">🤔</span>
+          <div class="deck-info">
+            <h4>Filosofia</h4>
+            <p>Pensadores e correntes</p>
+          </div>
+          <div class="deck-progress">
+            <span>5 cartões</span>
+            <span>⭐ +15 XP/cada</span>
+          </div>
+        </div>
+        <div class="deck-card" onclick="startFlashcardDeck('edfísica')">
+          <span class="deck-emoji">🏃</span>
+          <div class="deck-info">
+            <h4>Educação Física</h4>
+            <p>Esportes e corpo humano</p>
+          </div>
+          <div class="deck-progress">
+            <span>5 cartões</span>
+            <span>⭐ +15 XP/cada</span>
+          </div>
+        </div>
+        <div class="deck-card" onclick="startFlashcardDeck('idiomas')">
+          <span class="deck-emoji">🌐</span>
+          <div class="deck-info">
+            <h4>Idiomas</h4>
+            <p>Saudações e termos comuns</p>
+          </div>
+          <div class="deck-progress">
+            <span>5 cartões</span>
+            <span>⭐ +15 XP/cada</span>
+          </div>
+        </div>
+      </div>
+    </main>
+    <nav class="bottom-nav">
+      <button class="nav-item" data-screen="screen-dashboard" onclick="navTo(this,'screen-dashboard')"><span class="nav-icon">🏠</span><span class="nav-label">Início</span></button>
+      <button class="nav-item" data-screen="screen-aulas" onclick="navTo(this,'screen-aulas')"><span class="nav-icon">📚</span><span class="nav-label">Aulas</span></button>
+      <button class="nav-item active" data-screen="screen-flashcards" onclick="navTo(this,'screen-flashcards')"><span class="nav-icon">🃏</span><span class="nav-label">Flash Cards</span></button>
+      <button class="nav-item" data-screen="screen-desafios" onclick="navTo(this,'screen-desafios')"><span class="nav-icon">⚡</span><span class="nav-label">Desafios</span></button>
+      <button class="nav-item" data-screen="screen-perfil" onclick="navTo(this,'screen-perfil')"><span class="nav-icon">👤</span><span class="nav-label">Perfil</span></button>
+    </nav>
+  </div>
+
+  <!-- ===== SCREEN: FLASH CARDS PLAYER ===== -->
+  <div id="screen-flashcard-player" class="screen app-screen">
+    <header class="player-header">
+      <button class="btn-back-sm" onclick="goBack()">←</button>
+      <div class="player-progress-bar">
+        <div class="player-fill" id="fc-progress-fill" style="width: 20%"></div>
+      </div>
+      <div class="fc-counter" id="fc-counter" style="font-weight:700; font-size:0.85rem; color:var(--text-muted);">1 / 5</div>
+    </header>
+    <main class="app-main fc-player-main">
+      <div class="flashcard-wrapper">
+        <div class="flashcard" id="active-flashcard" onclick="flipFlashcard()">
+          <!-- Card Front -->
+          <div class="card-side card-front">
+            <span class="card-tag" id="fc-subject-tag">Matemática</span>
+            <div class="card-text" id="fc-question-text">Soma dos ângulos internos de um triângulo?</div>
+            <span class="card-instruction">Clique para virar 🔄</span>
+          </div>
+          <!-- Card Back -->
+          <div class="card-side card-back">
+            <span class="card-tag" id="fc-subject-tag-back">Matemática</span>
+            <div class="card-side-back-content">
+              <div class="card-answer" id="fc-answer-text">180°</div>
+              <div class="card-explanation" id="fc-explanation-text">A soma dos ângulos internos de qualquer triângulo no plano é sempre igual a 180 graus.</div>
+            </div>
+            <span class="card-instruction">Clique para voltar 🔄</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rating Buttons (show when card is flipped) -->
+      <div class="fc-actions" id="fc-actions">
+        <button class="fc-btn fc-btn-hard" onclick="rateFlashcard('hard')">🔴 Difícil<span>+5 XP</span></button>
+        <button class="fc-btn fc-btn-medium" onclick="rateFlashcard('medium')">🟡 Médio<span>+10 XP</span></button>
+        <button class="fc-btn fc-btn-easy" onclick="rateFlashcard('easy')">🟢 Fácil<span>+15 XP</span></button>
+      </div>
+    </main>
+  </div>
+
+  <!-- ===== SCREEN: DESAFIOS & RANKING ===== -->
+  <div id="screen-desafios" class="screen app-screen">
+    <header class="app-header">
+      <div class="header-left">
+        <h2 class="screen-title">Desafios & Ranking ⚡</h2>
+      </div>
+      <div class="header-right">
+        <div class="xp-chip">⭐ <span class="user-xp-display">1250</span> XP</div>
+      </div>
+    </header>
+    <main class="app-main">
+      <!-- Tabs header -->
+      <div class="tab-container">
+        <button class="tab-btn active" onclick="switchDesafioTab('challenge')">Desafio Diário ⚡</button>
+        <button class="tab-btn" onclick="switchDesafioTab('ranking')">Liga e Ranking 🏆</button>
+      </div>
+
+      <!-- TAB PANEL: DAILY CHALLENGE -->
+      <div class="tab-panel active" id="panel-challenge">
+        <div class="challenge-card">
+          <span class="challenge-icon">⚡</span>
+          <div class="challenge-info">
+            <h3>Desafio Diário</h3>
+            <p>5 Questões aleatórias sob pressão! Tempo reduzido (15 segundos) e recompensa multiplicada!</p>
+          </div>
+          <div class="challenge-meta-row">
+            <span class="challenge-chip">🔥 XP Duplicado!</span>
+            <span class="challenge-chip">🎯 5 Questões</span>
+          </div>
+          <div class="challenge-countdown" id="challenge-countdown">⏱️ Carregando...</div>
+          <button class="btn btn-primary btn-lg" onclick="startDailyChallenge()">Iniciar Desafio +30 XP 🚀</button>
+        </div>
+
+        <div class="perfil-info-card" style="margin-top:0">
+          <h3>📊 Histórico de Desafios</h3>
+          <div class="info-row">
+            <span class="info-label">Desafios Concluídos</span>
+            <span class="info-val" id="challenge-completed-count">12</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Maior pontuação (Streak)</span>
+            <span class="info-val">5 / 5 acertos</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">XP total ganho em Desafios</span>
+            <span class="info-val">360 XP</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB PANEL: LEADERBOARD RANKING -->
+      <div class="tab-panel" id="panel-ranking">
+        <div class="ranking-league-header">
+          <span class="league-crown">💎</span>
+          <div class="league-info">
+            <h4>Liga Diamante</h4>
+            <p>Os 10 melhores da semana avançam para a fase dos Campeões!</p>
+          </div>
+        </div>
+
+        <!-- Podium for top 3 -->
+        <div class="podium-container">
+          <!-- 2nd Place -->
+          <div class="podium-col podium-second">
+            <div class="podium-avatar-wrap">
+              <div class="podium-avatar">🦊</div>
+              <div class="podium-badge">2</div>
+            </div>
+            <span class="podium-name">Gabriel F.</span>
+            <span class="podium-xp">1350 XP</span>
+            <div class="podium-block">2</div>
+          </div>
+          <!-- 1st Place -->
+          <div class="podium-col podium-first">
+            <div class="podium-avatar-wrap">
+              <div class="podium-avatar">🦉</div>
+              <div class="podium-badge">1</div>
+            </div>
+            <span class="podium-name">Laura M.</span>
+            <span class="podium-xp">1580 XP</span>
+            <div class="podium-block">1</div>
+          </div>
+          <!-- 3rd Place -->
+          <div class="podium-col podium-third">
+            <div class="podium-avatar-wrap">
+              <div class="podium-avatar">🐧</div>
+              <div class="podium-badge">3</div>
+            </div>
+            <span class="podium-name">Mariana S.</span>
+            <span class="podium-xp">1280 XP</span>
+            <div class="podium-block">3</div>
+          </div>
+        </div>
+
+        <!-- Leaderboard list (fictional + dynamic user rank) -->
+        <div class="leaderboard-list" id="leaderboard-list">
+          <!-- Injected dynamically via JS to rank user based on state.xp -->
+        </div>
+      </div>
+    </main>
+    <nav class="bottom-nav">
+      <button class="nav-item" data-screen="screen-dashboard" onclick="navTo(this,'screen-dashboard')"><span class="nav-icon">🏠</span><span class="nav-label">Início</span></button>
+      <button class="nav-item" data-screen="screen-aulas" onclick="navTo(this,'screen-aulas')"><span class="nav-icon">📚</span><span class="nav-label">Aulas</span></button>
+      <button class="nav-item" data-screen="screen-flashcards" onclick="navTo(this,'screen-flashcards')"><span class="nav-icon">🃏</span><span class="nav-label">Flash Cards</span></button>
+      <button class="nav-item" data-screen="screen-desafios" onclick="navTo(this,'screen-desafios')"><span class="nav-icon">⚡</span><span class="nav-label">Desafios</span></button>
+      <button class="nav-item active" data-screen="screen-perfil" onclick="navTo(this,'screen-perfil')"><span class="nav-icon">👤</span><span class="nav-label">Perfil</span></button>
+    </nav>
+  </div>
+
+  <!-- ===== SCREEN: TUTOR IA ===== -->
+  <div id="screen-ai-tutor" class="screen app-screen">
+    <header class="app-header chat-header">
+      <div class="header-left">
+        <button class="btn-back-sm" onclick="closeAiTutor()">←</button>
+        <div class="tutor-header-profile">
+          <div class="tutor-header-avatar" id="tutor-header-avatar">🦉</div>
+          <div class="tutor-header-details">
+            <h3 class="screen-title" id="tutor-title">Tutor IA de Matemática</h3>
+            <span class="tutor-status"><span class="status-dot"></span>Online</span>
+          </div>
+        </div>
+      </div>
+      <div class="header-right">
+        <button class="btn-icon" onclick="clearTutorChat()" title="Limpar conversa">🧹</button>
+      </div>
+    </header>
+    
+    <main class="app-main chat-main" id="chat-messages-container">
+      <!-- Balões de conversa injetados dinamicamente por JS -->
+    </main>
+
+    <!-- Chips Rápidos de Sugestões -->
+    <div class="chat-suggestions-container">
+      <div class="chat-suggestions" id="chat-suggestions">
+        <!-- Injetados via JS -->
+      </div>
+    </div>
+
+    <!-- Campo de Entrada Fixo na Base -->
+    <div class="chat-input-bar">
+      <input type="text" id="chat-input-field" placeholder="Fale sua dificuldade ou peça um quiz..." autocomplete="off" />
+      <button id="btn-chat-send" class="btn-chat-send">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M22 2L11 13M22 2L15 22L11 13M11 13L2 9L22 2" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- ===== TOAST NOTIFICATION ===== -->
+  <div id="toast" class="toast hidden"></div>
+
+  <!-- ===== XP POPUP ===== -->
+  <div id="xp-popup" class="xp-popup hidden">
+    <div class="xp-popup-inner">
+      <div class="xp-burst">🌟</div>
+      <h3>+<span id="xp-popup-val">30</span> XP!</h3>
+      <p id="xp-popup-msg">Aula concluída!</p>
+    </div>
+  </div>
+
+  <!-- ===== HELP MODAL ===== -->
+  <div id="help-modal" class="modal-overlay hidden" onclick="closeHelp()">
+    <div class="modal-card" onclick="event.stopPropagation()">
+      <h3>🙋 Pedir ajuda</h3>
+      <p>Escolha como deseja receber suporte:</p>
+      <div class="help-options">
+        <button class="help-opt" onclick="showToast('Conectando com tutor ao vivo... 📡')">
+          <span class="help-opt-icon">👨‍🏫</span>
+          <div><strong>Tutor ao vivo</strong><small>Aula particular agora</small></div>
+        </button>
+        <button class="help-opt" onclick="showToast('Abrindo chat com assistente IA... 🤖')">
+          <span class="help-opt-icon">🤖</span>
+          <div><strong>Assistente IA</strong><small>Resposta instantânea</small></div>
+        </button>
+        <button class="help-opt" onclick="showToast('Abrindo fórum da comunidade... 💬')">
+          <span class="help-opt-icon">💬</span>
+          <div><strong>Comunidade</strong><small>Pergunta para outros alunos</small></div>
+        </button>
+      </div>
+      <button class="btn btn-outline btn-sm" onclick="closeHelp()">Cancelar</button>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
